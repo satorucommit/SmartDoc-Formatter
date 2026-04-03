@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartDoc | AI Transmutation</title>
+    <meta name="description" content="AI-Powered Document Transmutation">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+
+<body>
+    <div class="cosmic-bg">
+        <div class="nebula n1"></div>
+        <div class="nebula n2"></div>
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <header class="glass-header">
+        <div class="brand">
+            <div class="orb-logo"></div>
+            <h1>SmartDoc <span>Essence</span></h1>
+        </div>
+        <div class="transmute-controls">
+            <span class="label">Manifestation Style</span>
+            <div class="custom-select-wrapper">
+                <select id="format-mode">
+                    <option value="general">Standard Clarity</option>
+                    <option value="academic">Scholar Presence</option>
+                    <option value="business">Executive Power</option>
+                    <option value="creative">Poetic Flow</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <main class="creative-grid">
+        <div class="floating-container input-side">
+            <div class="glass-card main-input">
+                <div class="card-glow"></div>
+                <div class="card-header">
+                    <h2>Source Document</h2>
+                    <div class="mini-tabs">
+                        <button class="m-tab active" data-target="upload-view">Portal</button>
+                        <button class="m-tab" data-target="text-view">Scribe</button>
+                    </div>
+                </div>
+
+                <div class="tab-content">
+                    <div id="upload-view" class="view active-view">
+                        <div class="portal-drop" id="drop-zone">
+                            <div class="portal-svg">
+                                <svg viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="45" class="p-ring"></circle>
+                                    <path d="M50 30 V70 M30 50 H70" class="p-cross"></path>
+                                </svg>
+                            </div>
+                            <p class="portal-text">Infuse your .docx or .pdf</p>
+                            <span class="portal-sub">tap the void</span>
+                            <input type="file" id="file-input" accept=".docx,.pdf" hidden>
+                        </div>
+                        <div id="file-info" class="portal-status hidden">
+                            <div class="file-chip">
+                                <span class="file-name">document.docx</span>
+                                <button id="remove-file-btn">×</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="text-view" class="view">
+                        <textarea id="text-input" placeholder="Whisper your text here..."></textarea>
+                    </div>
+                </div>
+
+                <div class="portal-footer">
+                    <button id="format-btn" class="transmute-btn">
+                        <span class="btn-core">Transmute</span>
+                        <div class="btn-energy"></div>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="floating-container output-side">
+            <div class="glass-card main-output">
+                <div class="card-glow"></div>
+                <div class="card-header">
+                    <h2>Manifestation</h2>
+                    <div class="output-utils">
+                        <button class="util-btn" id="copy-btn" disabled title="Echo to Clipboard">
+                            <svg viewBox="0 0 24 24" width="18" height="18">
+                                <path fill="currentColor"
+                                    d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z" />
+                            </svg>
+                        </button>
+                        <button class="util-btn" id="download-btn" disabled title="Extract DOCX">
+                            <svg viewBox="0 0 24 24" width="18" height="18">
+                                <path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="output-canvas">
+                    <div id="output-placeholder" class="manifest-aura">
+                        <div class="aura-circle"></div>
+                        <p>Waiting for the first infusion...</p>
+                    </div>
+                    <div id="output-content" class="manifest-body hidden"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>

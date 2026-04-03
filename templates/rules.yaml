@@ -1,0 +1,10 @@
+heading_style: markdown
+tone: formal
+bullet_style: dash
+max_line_length: 80
+modes:
+  - general
+  - resume
+  - report
+  - notes
+  - linkedin

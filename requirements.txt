@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-docx
+pdfplumber
+pypandoc
+pyyaml
+tqdm
+requests
+python-multipart
